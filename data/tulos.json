@@ -1,24 +1,6 @@
 {
-  "tulos": "HÄVIÖ",
+  "tulos": "VOITTO",
   "ottelu": {
-    "id": 2026020456,
-    "alkoi": "2026-12-04T01:00:00Z",
-    "pudotuspeli": false,
-    "areena": "Rogers Place",
-    "koti": {
-      "lyhenne": "EDM",
-      "nimi": "Edmonton Oilers",
-      "lyhytNimi": "Oilers",
-      "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
-    },
-    "vieras": {
-      "lyhenne": "WSH",
-      "nimi": "Washington Capitals",
-      "lyhytNimi": "Capitals",
-      "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
-    }
-  },
-  "kaynnissa": {
     "id": 2026020468,
     "alkoi": "2026-12-05T20:30:00Z",
     "pudotuspeli": false,
@@ -36,6 +18,7 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
     }
   },
+  "kaynnissa": null,
   "seuraava": {
     "id": 2026020485,
     "alkoi": "2026-12-08T02:00:00Z",
