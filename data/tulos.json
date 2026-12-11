@@ -18,8 +18,7 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
     }
   },
-  "kaynnissa": null,
-  "seuraava": {
+  "kaynnissa": {
     "id": 2026020509,
     "alkoi": "2026-12-11T02:30:00Z",
     "pudotuspeli": false,
@@ -29,6 +28,24 @@
       "nimi": "Seattle Kraken",
       "lyhytNimi": "Kraken",
       "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg"
+    },
+    "vieras": {
+      "lyhenne": "WSH",
+      "nimi": "Washington Capitals",
+      "lyhytNimi": "Capitals",
+      "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
+    }
+  },
+  "seuraava": {
+    "id": 2026020524,
+    "alkoi": "2026-12-13T02:00:00Z",
+    "pudotuspeli": false,
+    "areena": "Ball Arena",
+    "koti": {
+      "lyhenne": "COL",
+      "nimi": "Colorado Avalanche",
+      "lyhytNimi": "Avalanche",
+      "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
     },
     "vieras": {
       "lyhenne": "WSH",
