@@ -18,8 +18,7 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
     }
   },
-  "kaynnissa": null,
-  "seuraava": {
+  "kaynnissa": {
     "id": 2026020555,
     "alkoi": "2026-12-18T00:00:00Z",
     "pudotuspeli": false,
@@ -35,6 +34,24 @@
       "nimi": "Detroit Red Wings",
       "lyhytNimi": "Red Wings",
       "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
+    }
+  },
+  "seuraava": {
+    "id": 2026020571,
+    "alkoi": "2026-12-20T00:00:00Z",
+    "pudotuspeli": false,
+    "areena": "Capital One Arena",
+    "koti": {
+      "lyhenne": "WSH",
+      "nimi": "Washington Capitals",
+      "lyhytNimi": "Capitals",
+      "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
+    },
+    "vieras": {
+      "lyhenne": "STL",
+      "nimi": "St. Louis Blues",
+      "lyhytNimi": "Blues",
+      "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg"
     }
   },
   "sarja": null
