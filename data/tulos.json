@@ -18,8 +18,7 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
     }
   },
-  "kaynnissa": null,
-  "seuraava": {
+  "kaynnissa": {
     "id": 2026020571,
     "alkoi": "2026-12-20T00:00:00Z",
     "pudotuspeli": false,
@@ -35,6 +34,24 @@
       "nimi": "St. Louis Blues",
       "lyhytNimi": "Blues",
       "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg"
+    }
+  },
+  "seuraava": {
+    "id": 2026020585,
+    "alkoi": "2026-12-21T19:00:00Z",
+    "pudotuspeli": false,
+    "areena": "Scotiabank Arena",
+    "koti": {
+      "lyhenne": "TOR",
+      "nimi": "Toronto Maple Leafs",
+      "lyhytNimi": "Maple Leafs",
+      "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg"
+    },
+    "vieras": {
+      "lyhenne": "WSH",
+      "nimi": "Washington Capitals",
+      "lyhytNimi": "Capitals",
+      "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
     }
   },
   "sarja": null
