@@ -18,8 +18,7 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg"
     }
   },
-  "kaynnissa": null,
-  "seuraava": {
+  "kaynnissa": {
     "id": 2026020585,
     "alkoi": "2026-12-21T19:00:00Z",
     "pudotuspeli": false,
@@ -35,6 +34,24 @@
       "nimi": "Washington Capitals",
       "lyhytNimi": "Capitals",
       "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
+    }
+  },
+  "seuraava": {
+    "id": 2026020605,
+    "alkoi": "2026-12-27T01:00:00Z",
+    "pudotuspeli": false,
+    "areena": "Capital One Arena",
+    "koti": {
+      "lyhenne": "WSH",
+      "nimi": "Washington Capitals",
+      "lyhytNimi": "Capitals",
+      "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
+    },
+    "vieras": {
+      "lyhenne": "CBJ",
+      "nimi": "Columbus Blue Jackets",
+      "lyhytNimi": "Blue Jackets",
+      "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
     }
   },
   "sarja": null
