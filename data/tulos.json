@@ -1,24 +1,6 @@
 {
   "tulos": "VOITTO",
   "ottelu": {
-    "id": 2026020585,
-    "alkoi": "2026-12-21T19:00:00Z",
-    "pudotuspeli": false,
-    "areena": "Scotiabank Arena",
-    "koti": {
-      "lyhenne": "TOR",
-      "nimi": "Toronto Maple Leafs",
-      "lyhytNimi": "Maple Leafs",
-      "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg"
-    },
-    "vieras": {
-      "lyhenne": "WSH",
-      "nimi": "Washington Capitals",
-      "lyhytNimi": "Capitals",
-      "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
-    }
-  },
-  "kaynnissa": {
     "id": 2026020605,
     "alkoi": "2026-12-27T01:00:00Z",
     "pudotuspeli": false,
@@ -36,6 +18,7 @@
       "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
     }
   },
+  "kaynnissa": null,
   "seuraava": {
     "id": 2026020622,
     "alkoi": "2026-12-29T00:00:00Z",
